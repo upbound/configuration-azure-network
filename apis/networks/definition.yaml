@@ -50,20 +50,20 @@ spec:
                           description: Type of database service to use (postgresql or mysql)
                           enum: ["postgres", "mysql"]
                       required:
-                        - addressRange
-                        - serviceType
+                      - addressRange
+                      - serviceType
                   managementPolicies:
                     description: ManagementPolicies for Azure Network resources. Defaults to ["*"] which includes all operations (Create, Observe, Update, Delete, LateInitialize). To orphan resources on deletion, use ["Create", "Observe", "Update", "LateInitialize"].
                     type: array
                     items:
                       type: string
                       enum:
-                        - "*"
-                        - Create
-                        - Observe
-                        - Update
-                        - Delete
-                        - LateInitialize
+                      - "*"
+                      - Create
+                      - Observe
+                      - Update
+                      - Delete
+                      - LateInitialize
                     default: ["*"]
                   providerConfigName:
                     description: Crossplane ProviderConfig to use for provisioning this resources
