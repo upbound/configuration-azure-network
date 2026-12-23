@@ -10,7 +10,7 @@ network_azure = e2etest.E2ETest(
     ),
     spec=e2etest.Spec(
         crossplane=e2etest.Crossplane(
-            version="2.5.0-up.1",
+            version="2.5.0-up.2",
             autoUpgrade=e2etest.AutoUpgrade(
                 channel="Rapid",
             ),
@@ -68,7 +68,7 @@ network_azure_with_dbs = e2etest.E2ETest(
     ),
     spec=e2etest.Spec(
         crossplane=e2etest.Crossplane(
-            version="2.5.0-up.1",
+            version="2.5.0-up.2",
             autoUpgrade=e2etest.AutoUpgrade(
                 channel="Rapid",
             ),
